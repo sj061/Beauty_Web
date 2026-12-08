@@ -1600,22 +1600,10 @@
       {
         "name": "클리오 샤프, 쏘 심플 워터프루프 펜슬 라이너 03 블랙브라운",
         "status": "in-use",
-        "openedAt": "2026-10-15",
+        "openedAt": "2026-12-08",
         "paoMonths": 6,
         "expiresAt": "2029-05-06",
-        "useBy": "2027-04-15",
-        "price": null,
-        "store": "올리브영",
-        "tone": null,
-        "openedAtAssumed": true
-      },
-      {
-        "name": "클리오 샤프, 쏘 심플 워터프루프 펜슬 라이너 03 블랙브라운",
-        "status": "unopened",
-        "openedAt": null,
-        "paoMonths": 6,
-        "expiresAt": "2029-05-06",
-        "useBy": "2029-05-06",
+        "useBy": "2027-06-08",
         "price": null,
         "store": "올리브영",
         "tone": null
