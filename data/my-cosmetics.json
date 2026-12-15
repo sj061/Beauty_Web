@@ -483,6 +483,17 @@
         "price": null,
         "store": null,
         "sample": true
+      },
+      {
+        "name": "정샘물 에센셜 물 크림",
+        "status": "unopened",
+        "openedAt": null,
+        "paoMonths": 12,
+        "expiresAt": "2029-10-22",
+        "useBy": "2029-10-22",
+        "price": null,
+        "store": null,
+        "sample": true
       }
     ],
     "mask-moisture": [
@@ -576,6 +587,17 @@
         "useBy": "2028-11-25",
         "price": null,
         "store": "증정품"
+      },
+      {
+        "name": "비긴스 바이 정샘물 블루 수국 히알루론산 수분 마스크",
+        "status": "unopened",
+        "openedAt": null,
+        "paoMonths": null,
+        "expiresAt": "2029-08-27",
+        "useBy": "2029-08-27",
+        "price": null,
+        "store": null,
+        "sample": true
       }
     ],
     "mask-soothing": [
@@ -1522,7 +1544,7 @@
         "expiresAt": "2029-09-16",
         "useBy": "2029-09-16",
         "price": 27900,
-        "store": null,
+        "store": "무신사",
         "tone": null
       },
       {
@@ -1533,7 +1555,7 @@
         "expiresAt": "2029-09-16",
         "useBy": "2029-09-16",
         "price": 27900,
-        "store": null,
+        "store": "무신사",
         "tone": null
       },
       {
@@ -2490,6 +2512,20 @@
           "굽굽"
         ],
         "review": "광감 은은함. 착색 연함. 붉은기 별로 없음"
+      },
+      {
+        "name": "정샘물 립프레션 메탈 세럼 글로스 #차이티",
+        "status": "unopened",
+        "openedAt": null,
+        "paoMonths": 12,
+        "expiresAt": "2028-12-11",
+        "useBy": "2028-12-11",
+        "price": null,
+        "store": null,
+        "tone": [
+          "핑크"
+        ],
+        "sample": true
       }
     ],
     "lip-liner": [
