@@ -252,6 +252,28 @@
         "openedAtAssumed": true
       },
       {
+        "name": "더마팩토리 나이아신아마이드 20% 세럼",
+        "status": "in-use",
+        "openedAt": "2026-12-17",
+        "paoMonths": null,
+        "expiresAt": "2029-08-26",
+        "useBy": "2029-08-26",
+        "price": null,
+        "store": null,
+        "openedAtAssumed": true
+      },
+      {
+        "name": "더마팩토리 나이아신아마이드 20% 세럼",
+        "status": "unopened",
+        "openedAt": null,
+        "paoMonths": null,
+        "expiresAt": null,
+        "useBy": null,
+        "price": null,
+        "store": null,
+        "memo": "유통기한 ?"
+      },
+      {
         "name": "이니스프리 비타씨 그린티 엔자임 잡티 토닝 세럼 이엑스",
         "status": "used-up",
         "openedAt": "2026-10-15",
