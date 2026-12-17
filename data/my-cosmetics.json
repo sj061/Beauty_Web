@@ -1381,14 +1381,15 @@
       },
       {
         "name": "AHC 마스터즈 아쿠아 리치 선크림",
-        "status": "in-use",
+        "status": "used-up",
         "openedAt": "2026-10-15",
         "paoMonths": null,
         "expiresAt": "2027-08-25",
         "useBy": "2027-08-25",
         "price": null,
         "store": "선물",
-        "openedAtAssumed": true
+        "openedAtAssumed": true,
+        "usedUpAt": "2026-12-17"
       },
       {
         "name": "프롬리에 비건 이지에프 시카 워터 선앰플",
