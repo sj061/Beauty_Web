@@ -2349,6 +2349,29 @@
           "굽굽"
         ],
         "openedAtAssumed": true
+      },
+      {
+        "name": "네이밍 블러리 치크밤 #탠모카",
+        "status": "in-use",
+        "openedAt": "2026-12-17",
+        "paoMonths": 12,
+        "expiresAt": "2029-05-27",
+        "useBy": "2027-12-17",
+        "price": null,
+        "store": null,
+        "tone": null,
+        "openedAtAssumed": true
+      },
+      {
+        "name": "네이밍 블러리 치크밤 #탠모카",
+        "status": "unopened",
+        "openedAt": null,
+        "paoMonths": 12,
+        "expiresAt": "2029-05-27",
+        "useBy": "2029-05-27",
+        "price": null,
+        "store": null,
+        "tone": null
       }
     ],
     "highlighter": [
