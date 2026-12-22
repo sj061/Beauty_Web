@@ -1,85 +1,82 @@
 <title>화장대</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
-/* Layout: one narrow column like a drawer list — summary, "use soon" strip, filters, then category shelves. */
-:root{
-  --bg:#f6f4f7; --surface:#ffffff; --line:#e4dfe8; --fg:#2a2230; --muted:#756a7d;
-  --accent:#8a2f5b; --accent-soft:#f3e3ec;
-  --warn:#a35c00; --warn-soft:#fbefdc; --crit:#b3261e; --crit-soft:#fbe4e2;
-  --coral:#ef7d62; --pink:#e46aa0; --goop:#a07a68;
-  --display:"Jua",system-ui,sans-serif;
-  --body:"IBM Plex Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+/* 봄웜 팔레트: 크림 바탕, 흰 카드, 코랄 포인트. 제목 → 곧 써야 할 제품(복숭아 카드) → 찾기 카드 → 카테고리별 카드 */
+:root{color-scheme:light;
+  --bg:#fff8f1; --card:#ffffff; --ink:#46302b; --sub:#98807a; --line:#f6e7dc;
+  --accent:#ee6c5c; --peach:#ffe3d3; --warn:#c47a12; --warn-soft:#fff0d6; --crit:#d9483a; --crit-soft:#ffe1dc;
+  --coral:#f08a6c; --pink:#ea8db1; --goop:#b5836f;
+  --display:"Jua","Noto Sans KR",system-ui,sans-serif;
+  --body:"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#18141b; --surface:#221d26; --line:#372f3d; --fg:#f0eaf3; --muted:#a99db1;
-  --accent:#e89abd; --accent-soft:#3a2431; --warn:#f0b35a; --warn-soft:#3a2c16; --crit:#ff8a80; --crit-soft:#3d1f1d;
-  --coral:#f59a83; --pink:#f08dbb; --goop:#c49e8b; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#18141b; --surface:#221d26; --line:#372f3d; --fg:#f0eaf3; --muted:#a99db1;
-  --accent:#e89abd; --accent-soft:#3a2431; --warn:#f0b35a; --warn-soft:#3a2c16; --crit:#ff8a80; --crit-soft:#3d1f1d;
-  --coral:#f59a83; --pink:#f08dbb; --goop:#c49e8b; color-scheme:dark}
-*{box-sizing:border-box}
-body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
-.wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
-h1{font-family:var(--display);font-weight:400;font-size:2.5rem;line-height:1.15;margin:0;color:var(--accent);text-wrap:balance}
-h2{font-size:.78rem;letter-spacing:.08em;color:var(--muted);margin:0;font-weight:600}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);letter-spacing:-.01em;
+  padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.wrap{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 4px}
+h1{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.1;margin:0;color:var(--accent)}
 .num{font-variant-numeric:tabular-nums}
-.summary{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted)}
-.summary b{color:var(--fg);font-weight:600}
-.soon{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
-.soon ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
-.soon li{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.soon li span:first-child{min-width:0}
-.controls{display:flex;flex-direction:column;gap:10px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding-block:8px;z-index:2}
-input[type=search]{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--fg)}
+.summary{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 10px;font-size:12px;color:var(--sub)}
+.summary b{color:var(--ink);font-weight:700}
+.card{background:var(--card);border-radius:24px;padding:20px;box-shadow:0 6px 24px rgba(190,110,80,.09)}
+.hero{background:linear-gradient(150deg,#ffd9c7,#ffc3b8);display:flex;flex-direction:column;gap:4px}
+.hero p{margin:0;font-size:13px}
+.big{font-size:46px;font-weight:700;line-height:1.15;letter-spacing:-.04em;margin:2px 0 10px}
+.big small{font-size:20px;font-weight:700;margin-left:2px}
+.soon{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.soon li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;border-top:1px solid rgba(255,255,255,.7)}
+.soon li:first-child{border:0;padding-top:0}
+.soon .meta{color:#8a6a62}
+.controls{display:flex;flex-direction:column;gap:12px}
+input[type=search]{width:100%;font:inherit;padding:11px 16px;border:0;border-radius:14px;background:var(--bg);color:var(--ink)}
+input[type=search]::placeholder{color:var(--sub)}
 .row{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font:inherit;font-size:.85rem;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.chip{font:inherit;font-size:13px;padding:6px 14px;border-radius:999px;border:0;background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--peach);color:var(--accent);font-weight:700}
 .chip:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.shelf{display:flex;flex-direction:column;gap:6px}
-.shelf h3{margin:0;font-size:1rem;display:flex;gap:8px;align-items:baseline}
-.shelf h3 small,.parent small{color:var(--muted);font-weight:400}
-.parent{margin:0 0 -10px;font-size:1.05rem;display:flex;gap:8px;align-items:baseline}
-.shelf.child{padding-left:12px;border-left:2px solid var(--line)}
-.shelf.child h3{font-size:.92rem}
-.group{font-size:.72rem;color:var(--accent);font-weight:600;letter-spacing:.04em}
-details{background:var(--surface);border:1px solid var(--line);border-radius:10px}
-summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.zone{font-size:17px;font-weight:700;margin:10px 0 0;padding:0 4px}
+.parent{font-size:13px;font-weight:700;color:var(--sub);margin:4px 0 -4px;padding:0 4px;display:flex;gap:6px;align-items:baseline}
+.parent small{font-weight:400}
+.shelf h3{margin:0 0 6px;font-size:15px;font-weight:700;display:flex;gap:8px;align-items:baseline}
+.shelf h3 small{font-size:12px;color:var(--sub);font-weight:400}
+details{border-top:1px solid var(--line)}
+details:first-of-type{border-top:0}
+summary{list-style:none;cursor:pointer;padding:10px 0;display:flex;flex-direction:column;gap:3px}
 summary::-webkit-details-marker{display:none}
 .top{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
-.name{min-width:0;font-weight:500}
-.count{flex:none;font-weight:600;color:var(--accent)}
-.meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.82rem;color:var(--muted);align-items:center}
+.name{font-weight:500}
+.count{flex:none;font-weight:700;color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--sub);align-items:center}
 .dot{display:inline-flex;align-items:center;gap:4px}
-.dot::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
-.pill{flex:none;white-space:nowrap;font-size:.75rem;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.dot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.pill{flex:none;white-space:nowrap;font-size:11.5px;padding:2px 9px;border-radius:999px;background:var(--peach);color:#b8574a;font-weight:500}
 .pill.warn{background:var(--warn-soft);color:var(--warn)} .pill.crit{background:var(--crit-soft);color:var(--crit)}
-.units{border-top:1px solid var(--line);margin:0;padding:8px 12px 10px;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.85rem}
-.units li{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--muted)}
-.units li b{color:var(--fg);font-weight:500}
-.empty{color:var(--muted);text-align:center;padding:24px 0}
-footer{color:var(--muted);font-size:.8rem}
-.zone{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1.2;margin:4px 0 -8px;color:var(--accent)}
+.hero .pill{background:rgba(255,255,255,.75)}
+.units{margin:0 0 10px;padding:10px 14px;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:13px;background:var(--bg);border-radius:14px}
+.units li{display:flex;flex-wrap:wrap;gap:2px 12px;color:var(--sub)}
+.units li b{color:var(--ink);font-weight:700}
+.empty{color:var(--sub);text-align:center;padding:24px 0}
+footer{color:var(--sub);font-size:12px;text-align:center}
 </style>
 
 <div class="wrap">
-  <header style="display:flex;flex-direction:column;gap:8px">
+  <header>
     <h1>화장대</h1>
     <div class="summary num" id="summary"></div>
   </header>
-  <section class="soon" aria-labelledby="soon-h">
-    <h2 id="soon-h">곧 써야 할 제품 · 6개월 이내</h2>
-    <ul id="soon"></ul>
+  <section class="card hero" aria-labelledby="soon-h">
+    <p id="soon-h">6개월 안에 써야 할 제품</p>
+    <div class="big num" id="soonN"></div>
+    <ul class="soon" id="soon"></ul>
   </section>
-  <div class="controls">
-    <input type="search" id="q" placeholder="제품명·종류·상태로 찾기 (예: 토너, 미개봉, 헤라)" aria-label="제품명, 종류, 상태 검색">
+  <div class="card controls">
+    <input type="search" id="q" placeholder="제품명·종류·상태로 찾기" aria-label="제품명, 종류, 상태 검색">
     <div class="row" id="groups" role="group" aria-label="대분류"></div>
-    <div class="row" id="filters" role="group" aria-label="상태와 톤"></div>
+    <div class="row" id="filters" role="group" aria-label="톤, 샘플, 리뷰"></div>
   </div>
-  <main id="list" style="display:flex;flex-direction:column;gap:22px"></main>
+  <main id="list" style="display:flex;flex-direction:column;gap:14px"></main>
   <footer id="foot"></footer>
 </div>
 
@@ -120,6 +117,7 @@ function renderSummary(){
     const k = i.name+"|"+i.useBy+"|"+i.status; const e = soonMap.get(k);
     e ? e.n++ : soonMap.set(k, {...i, n:1}); });
   const soon = [...soonMap.values()].sort((a,b) => a.useBy.localeCompare(b.useBy));
+  document.getElementById("soonN").innerHTML = `${soon.reduce((n,i)=>n+i.n,0)}<small>개</small>`;
   document.getElementById("soon").innerHTML = soon.length
     ? soon.map(i => `<li><span>${esc(i.name)}${i.n>1?` <b class="num">×${i.n}</b>`:""} <span class="meta" style="display:inline">· ${STATUS[i.status]||"상태 모름"}</span></span>${duePill(i.useBy)}</li>`).join("")
     : `<li><span class="meta">6개월 안에 기한이 끝나는 제품이 없어요.</span></li>`;
@@ -178,7 +176,7 @@ function renderList(){
       html += `<h3 class="parent">${esc(parent)} <small class="num">${pn}개</small></h3>`;
     }
     lastP = parent;
-    html += `<section class="shelf${parent?" child":""}"><h3>${esc(CATS[g].subcategories[s])} <small class="num">${list.length}개</small></h3>`;
+    html += `<section class="card shelf"><h3>${esc(CATS[g].subcategories[s])} <small class="num">${list.length}개</small></h3>`;
     for (const [name, units] of sorted){
       const RV = state.f.has("used-up");
       const cnt = {}; units.filter(u => u.status!=="used-up" && !RV).forEach(u => { const k = STATUS[u.status]||"상태 모름"; cnt[k]=(cnt[k]||0)+1; });
