@@ -1007,13 +1007,14 @@
       },
       {
         "name": "아이오페 레티놀 세럼 인 겔 마스크",
-        "status": "unopened",
+        "status": "used-up",
         "openedAt": null,
         "paoMonths": null,
         "expiresAt": "2027-04-09",
         "useBy": "2027-04-09",
         "price": null,
-        "store": null
+        "store": null,
+        "usedUpAt": "2026-12-28"
       },
       {
         "name": "아이오페 레티놀 세럼 인 겔 마스크",
